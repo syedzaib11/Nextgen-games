@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "little-rice-e246",
+  "name": "nextgengames",
   "compatibility_date": "2026-12-02",
   "assets": {
     "directory": "./"
